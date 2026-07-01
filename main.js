@@ -19,7 +19,7 @@
 //  IMPORTANTE: No compartir esta URL públicamente.
 // ============================================================
 
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyh0sfOfEeXVDI8_PGiZgCn7MupAQpRbzbPbAr3QsBSkOXf48udTEn0t2d82gjIsPgk/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwsy0odQ8foKeM40vC0ZK_McdJk3ntHuiWLFAQqJoyUp0cgAOzgpI_f8PaeifrGejdyfA/exec";
 
 
 // ============================================================
