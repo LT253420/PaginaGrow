@@ -54,6 +54,22 @@ body {
     overflow-x: hidden;
 }
 
+/* Fondo circuitos */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image: url('https://res.cloudinary.com/dfis4ppv/image/upload/v1783015679/Dise%C3%B1o_circuito_3_1920x1080_qbrjcj.jpg');
+    background-size: cover;
+    background-position: center;
+
+    opacity: 0.08;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
 /* Navigation */
 .navbar {
     position: fixed;
