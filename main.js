@@ -355,3 +355,7 @@ if (contactForm) {
         }
     });
 }
+
+if (window.lucide) {
+    lucide.createIcons();
+}
