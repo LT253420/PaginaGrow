@@ -1808,3 +1808,11 @@ body:has(.course-detail) .menu-toggle.active span:nth-child(3) {
     }
 
 }
+
+#reciclaje p {
+    text-align: justify;
+}
+
+#reciclaje .about-item p {
+    text-align: center;
+}
