@@ -8,6 +8,7 @@
     <link rel="icon" href="icon-light.ico">
     <link rel="icon" href="icon-dark.ico" media="(prefers-color-scheme: light)">
     <link rel="icon" href="icon-light.ico" media="(prefers-color-scheme: dark)">
+    <!-- ESTO ES PARA UTILIZAR LUCIDE Si QUISIERA <script src="https://unpkg.com/lucide@latest"></script>-->
     <link rel="stylesheet" href="style.css">
     <meta property="og:title" content="Grow Educativa | Cursos Reparacion de celulares">
     <meta property="og:description" content="Estudiá reparación de celulares con Grow Educativa. Capacitación técnica profesional, clases prácticas, modalidad online y presencial y rápida salida laboral.">
@@ -30,6 +31,8 @@
                 <li><a href="#nosotros" class="nav-link">Quiénes Somos</a></li>
                 <li><a href="#faq" class="nav-link">Preguntas Frecuentes</a></li>
                 <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="#reciclaje" class="nav-link">Desechos Electrónicos</a></li>
+                
             </ul>
         </div>
     </nav>
@@ -97,28 +100,38 @@
                 <p class="section-subtitle fade-in">Programas completos de formación técnica diseñados para profesionales del futuro</p>
                 <div class="cards-grid fade-in">
                     <article class="card">
-                        <div class="card-image"><img src="https://res.cloudinary.com/dfis4ppv/image/upload/v1782840495/IMG_0918_xcfzcw.jpg" alt="Curso Básico"></div>
-                        <div class="card-content">
-                            <h3>Reparación de Celulares</h3>
-                            <p>Aprende los fundamentos de la reparación: desarmado, cambio de piezas, diagnóstico y mucho más.</p>
-                            <span class="card-badge">32 semanas</span>
-                        </div>
+                        <a href="/cursos/reparacion-de-celulares/">
+                            <div class="card-image">
+                                <img src="https://res.cloudinary.com/dfis4ppv/image/upload/v1782840495/IMG_0918_xcfzcw.jpg" alt="Curso Básico">
+                            </div>
+
+                            <div class="card-content">
+                                <h3>Reparación de Celulares</h3>
+                                <p>Aprende los fundamentos de la reparación: desarmado, cambio de piezas, diagnóstico y mucho más.</p>
+                                <span class="card-badge">32 semanas</span>
+                            </div>
+                        </a>
                     </article>
+                        
                     <article class="card">
+                        <a href="/cursos/Microsoldadura-electronica/">
                         <div class="card-image"><img src="https://res.cloudinary.com/dfis4ppv/image/upload/v1782855017/Microsoldadura_dl8w0u.jpg" alt="Curso Avanzado"></div>
                         <div class="card-content">
                             <h3>Microsoldadura Electrónica</h3>
                             <p>Microsoldadura, reparación de placas y técnicas especializadas. Diagnóstico Avanzado y mucho más.</p>
                             <span class="card-badge">En Proceso</span>
                         </div>
+                        </a>
                     </article>
                     <article class="card">
+                        <a href="/cursos/computacion/">
                         <div class="card-image"><img src="https://res.cloudinary.com/dfis4ppv/image/upload/v1782853896/ChatGPT_Image_30_jun_2026_17_30_47_dxcw4x.png" alt="Curso de Software"></div>
                         <div class="card-content">
                             <h3>Computación</h3>
                             <p>Instalación de sistemas operativos, Manejo de Word, Excel y Photoshop Básicos.</p>
                             <span class="card-badge">En Proceso</span>
                         </div>
+                    </a>
                     </article>
                      <article class="card">
                         <div class="card-image"><img src="https://res.cloudinary.com/dfis4ppv/image/upload/v1782856066/Y_Mucho_m%C3%A1s_jvs6dc.jpg" alt="Curso de Software"></div>
@@ -199,8 +212,14 @@
                     </div>
                     <div class="faq-item">
                         <button class="faq-question" aria-expanded="false"><span>¿Puedo hacer el curso online?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
-                        <div class="faq-answer"><p>Claro! La modalidad de los cursos también es online, desde que hagas la inscripción vas a podes ver el contenido en el horario que tu elijas, ademas de eso podes seguir una propia rutina de aprendizaje, nosotros te damos todo el contenido. Para el caso de clases en VIVO, la modalidad de los cursos impartidas es sobre Preguntas/respuestas resolviendo dudas acerca del contenido o trabajando de forma práctica, examinando los resultados. 
-En cualquier caso,vas a contar con asesoría especializada de un profesor experto en la materia, para poder resolver dudas, que te comparta su experiencia y se realice el aprendizaje de la mejor forma posible.</p></div>
+                        <div class="faq-answer"><p>Claro! La modalidad de los cursos también es online,
+                        desde que hagas la inscripción vas a podes ver el contenido en el horario que 
+                        vos elijas, ademas de eso podes seguir una propia rutina de aprendizaje, nosotros te damos
+                        todo el contenido. Para el caso de clases en VIVO, la modalidad de los cursos impartidas 
+                        es sobre Preguntas/respuestas resolviendo dudas acerca del contenido o trabajando de forma
+                        práctica, examinando los resultados. En cualquier caso,vas a contar con asesoría especializada
+                        de un profesor experto en la materia, para poder resolver dudas, que te comparta su experiencia
+                        y se realice el aprendizaje de la mejor forma posible.</p></div>
                     </div>
                     <div class="faq-item">
                         <button class="faq-question" aria-expanded="false"><span>¿Cuanto dura un curso de reparación de celulares?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
@@ -223,7 +242,7 @@ En cualquier caso,vas a contar con asesoría especializada de un profesor expert
                     <div class="contact-info">
                         <div class="contact-item">
                             <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
-                            <div><h3>Ubicación</h3><p>Galería de compras Paseo algima. Av. Dr Ricardo Balbín 1540,segundo piso<br>San Miguel</p></div>
+                            <div><h3>Ubicación</h3><p>Galería de compras Paseo algima. Av. Dr Ricardo Balbín 1540,segundo piso. Local 79 o estudio 3<br>San Miguel</p></div>
                         </div>
                         <div class="contact-item">
                             <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg></div>
@@ -248,6 +267,108 @@ En cualquier caso,vas a contar con asesoría especializada de un profesor expert
                 </div>
             </div>
         </section>
+
+        <section id="reciclaje" class="section section-alt">
+            <div class="container">
+                <div class="section-image fade-in"><img src="https://res.cloudinary.com/dfis4ppv/image/upload/v1790801035/Desechos_sryxkz.jpg" alt="Politicas de reciclaje" width="600"></div>
+                <h2 class="section-title fade-in">Politica de Reciclaje y Desechos Electrónicos</h2>
+                <p class="section-subtitle fade-in">
+                    Somos una empresa con conciencia ambiental, que busca reducir los desechos celulósicos (papel, carton, etc)
+                    y electrónicos al máximo, Aprovechando cada componente para la práctica, la reutilización o su 
+                    correcto proceso de desecho. Con eso en mente, buscamos ofrecer el mismo servicio para que las 
+                    personas puedan evitar Tirar sus desechos electrónicos a la basura y eviten la alta contaminación 
+                    que estos producen al desecharlos junto a la basura común. <br>
+                    <br> 
+                    En Argentina se desechan aproximadamente 10,3 kilos de basura electrónica por persona al año,
+                             lo que suma unas 465.000 toneladas anuales. Cerca del 60% de estos residuos terminan 
+                             en basurales a cielo abierto o rellenos comunes sin el tratamiento adecuado.
+                    <br>
+                    Para evitar esto, Podés acercarte a Nuestro instituto, para dejar tus desechos electrónicos y poder desecharlos correctamente.
+
+                </p>
+                <div class="about-grid fade-in">
+                    <div class="about-item">
+                        <div class="about-icon">
+                        <i data-lucide="droplets"></i>
+                        </div>
+                        <h3>Contaminación al agua</h3>
+                        <p>
+                            Se estima popularmente que una pila o batería mal descartada puede llegar a contaminar miles
+                            de litros de agua (cifras que varían según el tipo de metal y tamaño, asociándose hasta 
+                            600.000 litros en acumulaciones o pilas con metales pesados si se lixivian en basureros)
+                        </p>
+                    </div>
+                    <div class="about-item">
+                        <div class="about-icon">
+                        <i data-lucide="anvil"></i>
+                        </div>
+                            <h3>Metales Pesados</h3>
+                        <p>
+                            El plomo, el mercurio, el cadmio y el arsénico presentes en pantallas, baterías
+                             y circuitos contaminan el suelo y las fuentes de agua subterránea (mantos freáticos)
+                        </p>
+                    </div>
+                    <div class="about-item">
+                        <div class="about-icon">
+                        <i data-lucide="package"></i>
+                        </div>
+                        <h3>Plásticos Tóxicos</h3>
+                        <p>
+                            Plásticos tóxicos: El PVC y otros plásticos liberan químicos nocivos al medio ambiente 
+                            y tardan entre 300 y 1.000 años en descomponerse
+                        <p>
+                    </div>
+                    <div class="about-item">
+                        <div class="about-icon">
+                        <i data-lucide="timer"></i>    
+                        </div>
+                        <h3>Tiempos de Degradación</h3>
+                        <p>
+                            Las baterías demoran unos 150 años en degradarse, y los componentes de vidrio de las 
+                            pantallas pueden tardar hasta 4.000 años.
+                        <p>
+                    </div>
+                    <div class="about-item">
+                        <div class="about-icon">
+                            <i data-lucide="flame"></i>
+                        </div>
+                        <h3>Riesgo de Incendio</h3>
+                        <p>
+                            En los Tachos de basura o bolsas, las baterías dañadas o aplastadas pueden sufrir cortocircuitos
+                             o fugas térmicas, provocando incendios subterráneos que emiten gases tóxicos al aire. Incluso, 
+                             las baterías de Litio (como la de los celulares) Pueden Generar una llamarada al pincharse.
+                             Generando Riesgos Potenciales de incendio.
+                        <p>
+                    </div>
+                    <div class="about-item">
+                        <div class="about-icon">
+                        <i data-lucide="funnel"></i>    
+                        </div>
+                        <h3>Lixiviación</h3>
+                        <p>
+                           Al tirarlas a la basura común, la corrosión rompe la estructura y 
+                           libera sustancias tóxicas y metales al suelo y napas de agua
+                        <p>
+                    </div>
+                </div>
+                
+                <!--Esto es un comentario de Los contadores.-->
+                <!--<div class="stats-grid fade-in">
+                    <div class="stat-item"><span class="stat-number" data-count="+300">+300</span><span class="stat-label">Egresados</span></div>
+                    <div class="stat-item"><span class="stat-number" data-count="8">8</span><span class="stat-label">Años de Experiencia</span></div>
+                    <div class="stat-item"><span class="stat-number" data-count="95">95</span><span class="stat-label">% Satisfacción</span></div>
+                </div>-->
+            </div>
+        
+            <div class="about-grid fade-in">
+                    <div class="about-item">
+                        
+                        <p>Somos Grow Educativa. Un equipo dedicado completamente a nuestra labor. 
+                            <br><br>Buscamos hacer las cosas bien.
+                        </p>
+                    </div>
+        </section>
+
     </main>
 
     <footer class="footer">
